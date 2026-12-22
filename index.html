@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daybloom — Your life, one screen · Free planner for PC + mobile</title>
+<meta name="description" content="Daybloom is a free life planner for PC and mobile with a Sri Lankan soul: habits that bloom, a focus forest, Poya calendar, money in rupees and 2027 goals. No account. Your data stays on your device. Open it free at daybloom-seven.vercel.app/app">
+<meta property="og:title" content="Daybloom — Your life, one screen">
+<meta property="og:description" content="A free planner for PC + mobile with a Sri Lankan soul. Habits that bloom, focus forest, Poya calendar, money in rupees, 2027 goals.">
+<meta property="og:image" content="https://daybloom-seven.vercel.app/assets/og-image.png">
+<meta property="og:url" content="https://daybloom-seven.vercel.app/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Daybloom — Your life, one screen">
+<meta name="twitter:description" content="A free planner for PC + mobile with a Sri Lankan soul. Habits that bloom, focus forest, Poya calendar, money in rupees, 2027 goals.">
+<meta name="twitter:image" content="https://daybloom-seven.vercel.app/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{--cream:#faf3e3;--ink:#21301f;--muted:#5d6b58;--green:#1d4a32;--green2:#2e7d4f;--gold:#c9962e;--maroon:#6d2137;--card:#fffaf0;--line:rgba(90,70,30,.16);--shadow:0 24px 60px rgba(60,45,10,.18)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#fdf8ec,var(--cream) 40%,#f6ecd6);line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.15}
+img{max-width:100%;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.batik{height:10px;background:repeating-linear-gradient(45deg,var(--maroon) 0 10px,var(--gold) 10px 20px,var(--green) 20px 30px,#e8d9b8 30px 40px);opacity:.85}
+nav{position:sticky;top:14px;z-index:50;margin:14px auto 0;max-width:1140px;padding:0 22px}
+.nav-in{display:flex;align-items:center;gap:14px;background:rgba(255,250,240,.82);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:9px 12px 9px 18px;box-shadow:0 10px 30px rgba(60,45,10,.12)}
+.logo{display:flex;align-items:center;gap:10px;font-family:Georgia,serif;font-size:21px;color:var(--ink);text-decoration:none}
+.logo img{width:34px;height:34px;border-radius:10px}
+.nav-links{margin-left:auto;display:flex;gap:22px;align-items:center}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:600}
+.nav-links a:hover{color:var(--green)}.nav-links a.btn{color:#fff8e8}
+.btn{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--green2),var(--green));color:#fff8e8;text-decoration:none;font-weight:700;border-radius:999px;padding:13px 26px;box-shadow:0 12px 28px rgba(29,74,50,.35);transition:transform .18s,box-shadow .18s;border:1px solid rgba(255,255,255,.25)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(29,74,50,.4)}
+.btn.small{padding:9px 20px;font-size:14.5px}
+.btn.ghost{background:rgba(255,250,240,.7);color:var(--green);box-shadow:none;border:1px solid var(--line)}
+.hero{position:relative;padding:64px 0 30px;text-align:center}
+.hero::before{content:"";position:absolute;inset:-40px 0 auto;height:640px;background:radial-gradient(600px 300px at 20% 10%,rgba(246,196,83,.35),transparent 70%),radial-gradient(700px 340px at 85% 0%,rgba(127,201,138,.35),transparent 70%),radial-gradient(500px 260px at 55% 30%,rgba(247,168,196,.28),transparent 70%);pointer-events:none}
+.hero h1{font-size:clamp(40px,6.4vw,72px);letter-spacing:-.01em;position:relative}
+.hero h1 em{color:var(--green2);font-style:italic}
+.hero h1 .gold{color:var(--gold)}
+.hero p.lead{max-width:640px;margin:20px auto 0;font-size:clamp(16px,2.2vw,19px);color:var(--muted);position:relative}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px;position:relative}
+.cta-note{margin-top:14px;font-size:13.5px;color:var(--muted)}
+.pills{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-top:22px;position:relative}
+.pill{background:rgba(255,250,240,.85);border:1px solid var(--line);border-radius:999px;padding:6px 15px;font-size:13px;font-weight:600;color:var(--green)}
+.device{position:relative;max-width:980px;margin:46px auto 0;background:linear-gradient(160deg,#3a3f3a,#191d19);border-radius:26px;padding:14px 14px 34px;box-shadow:var(--shadow)}
+.device::after{content:"";position:absolute;left:50%;bottom:11px;transform:translateX(-50%);width:120px;height:5px;border-radius:99px;background:rgba(255,255,255,.28)}
+.device img{border-radius:15px}
+.float-chip{position:absolute;background:rgba(255,250,240,.92);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;padding:10px 16px;font-size:13.5px;font-weight:700;color:var(--green);box-shadow:0 14px 34px rgba(60,45,10,.2);animation:bob 5s ease-in-out infinite;z-index:2}
+.chip-a{left:-26px;top:64px}.chip-b{right:-22px;bottom:90px;animation-delay:-2.4s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+section{padding:74px 0 8px}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 36px}
+.sec-head h2{font-size:clamp(30px,4.4vw,44px);margin-top:12px}
+.sec-head p{color:var(--muted);margin-top:12px}
+.scenes{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.scene{border-radius:20px;overflow:hidden;position:relative;box-shadow:0 16px 38px rgba(30,40,60,.25);border:1px solid rgba(255,255,255,.5);margin:0}
+.scene img{height:230px;width:100%;object-fit:cover;transition:transform .6s}
+.scene:hover img{transform:scale(1.07)}
+.scene span{position:absolute;left:12px;bottom:10px;color:#fff8e8;font-size:13px;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.65);z-index:2}
+.scene::after{content:"";position:absolute;inset:auto 0 0;height:56px;background:linear-gradient(transparent,rgba(10,18,28,.55))}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:linear-gradient(165deg,var(--card),#fdf3dd);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 14px 34px rgba(60,45,10,.09);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;margin-bottom:16px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+.i-rose{background:#fde3ee}.i-sky{background:#dceffb}.i-peach{background:#ffe7d3}.i-mint{background:#dcf3e2}.i-gold{background:#fbeecb}.i-lilac{background:#e9e1fb}
+.show{display:grid;grid-template-columns:1fr 1.25fr;gap:44px;align-items:center;padding:44px 0}
+.show.rev{grid-template-columns:1.25fr 1fr}
+.show h2{font-size:clamp(28px,3.8vw,40px);margin:12px 0 14px}
+.show p{color:var(--muted);max-width:460px}
+.show ul{list-style:none;margin-top:18px;display:grid;gap:10px;padding:0}
+.show li{padding-left:30px;position:relative;font-weight:600;font-size:15px}
+.show li::before{content:"🌸";position:absolute;left:0}
+.frame{background:linear-gradient(160deg,#3a3f3a,#191d19);border-radius:22px;padding:11px;box-shadow:var(--shadow)}
+.frame img{border-radius:13px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:rgba(255,250,240,.9);border:1px solid var(--line);border-radius:24px;padding:30px}
+.step .num{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-size:20px;margin-bottom:16px}
+.step h3{font-size:20px;margin-bottom:7px}.step p{color:var(--muted);font-size:15px}
+.honest{background:linear-gradient(150deg,var(--green),#123322);color:#f3ecd9;border-radius:30px;padding:48px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;box-shadow:var(--shadow)}
+.honest h2{color:#fff8e8;font-size:clamp(28px,3.6vw,38px)}
+.honest p{color:#cfdcc8;margin-top:14px}
+.honest ul{list-style:none;display:grid;gap:14px;align-content:center;padding:0}
+.honest li{padding-left:32px;position:relative;font-weight:600}
+.honest li::before{content:"✓";position:absolute;left:0;color:#f6c453;font-weight:800}
+.faq{max-width:760px;margin:0 auto;display:grid;gap:12px}
+details{background:rgba(255,250,240,.92);border:1px solid var(--line);border-radius:18px;padding:18px 22px}
+summary{cursor:pointer;font-weight:700;font-size:16px}
+details p{color:var(--muted);margin-top:9px;font-size:15px}
+.final{text-align:center;padding:84px 0 70px}
+.final h2{font-size:clamp(34px,5vw,54px);margin-top:12px}
+.final p{color:var(--muted);margin:16px auto 30px;max-width:520px}
+footer{border-top:1px solid var(--line);padding:30px 0 42px;text-align:center;color:var(--muted);font-size:14px}
+footer .serif{font-size:19px;color:var(--ink)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.features,.steps{grid-template-columns:1fr 1fr}.scenes{grid-template-columns:repeat(3,1fr)}.show,.show.rev,.honest{grid-template-columns:1fr}.nav-links a:not(.btn){display:none}.chip-a{left:6px}.chip-b{right:6px}}
+@media(max-width:560px){.features,.steps,.scenes{grid-template-columns:1fr}.scene img{height:190px}.honest{padding:32px 24px}.float-chip{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav><div class="nav-in">
+  <a class="logo" href="#"><img src="assets/favicon.svg" alt="">Daybloom</a>
+  <div class="nav-links">
+    <a href="#features">Features</a><a href="#scenes">Scenes</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
+    <a class="btn small" href="/app" style="white-space:nowrap">Open free 🌿</a>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <p class="eyebrow">Ayubowan · a free planner for PC + mobile, with a Sri Lankan soul</p>
+  <h1>Your life, <em>one screen.</em><br>A garden that <span class="gold">grows with you.</span></h1>
+  <p class="lead">Habits that bloom, a focus forest, Poya calendar, money in rupees and your 2027 goals — one calm dashboard that re-lights with your real day. No account. No cloud. Your data stays on your device.</p>
+  <div class="cta-row">
+    <a class="btn" href="/app">🌿 Open Daybloom free</a>
+    <a class="btn ghost" href="Daybloom-free-PC-planner.zip" download>Download for PC</a>
+  </div>
+  <p class="cta-note">Free forever · opens in any browser · on phone, tap Share → Add to Home Screen · or comment <strong>BLOOM</strong> on our posts</p>
+  <div class="pills"><span class="pill">🌸 Habits that bloom</span><span class="pill">🌿 5 Sri Lankan scenes</span><span class="pill">🌕 Poya + holidays</span><span class="pill">🎯 2027 Goals</span><span class="pill">🔒 Data stays on your device</span><span class="pill">📱 PC + mobile</span></div>
+  <div class="device reveal">
+    <img src="assets/shot-dashboard.jpg" alt="Daybloom dashboard with day score, garden strip and a Sri Lankan scene behind glass">
+    <div class="float-chip chip-a">🔥 47-day streak</div>
+    <div class="float-chip chip-b">🌱 Sprout grows with you</div>
+  </div>
+</div></header>
+
+<div class="batik" aria-hidden="true"></div>
+
+<section id="scenes"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">Sri Lanka inside your planner</p>
+  <h2>Five scenes, re-lit by your real time of day</h2>
+  <p>Dawn, golden hour, night — the sky follows your clock and the sun. Pin your favourite, or let it change daily.</p></div>
+  <div class="scenes reveal">
+    <figure class="scene"><img src="assets/scene-stupa.jpg" alt="Stupa by the lake scene"><span>Stupa by the lake</span></figure>
+    <figure class="scene"><img src="assets/scene-ella.jpg" alt="Ella Nine Arches scene"><span>Ella · Nine Arches</span></figure>
+    <figure class="scene"><img src="assets/scene-lotus.jpg" alt="Colombo Lotus Tower scene"><span>Colombo · Lotus Tower</span></figure>
+    <figure class="scene"><img src="assets/scene-elephants.jpg" alt="Elephants in the lake scene"><span>Elephants in the lake</span></figure>
+    <figure class="scene"><img src="assets/scene-stilt.jpg" alt="Stilt fishermen scene"><span>Stilt fishermen</span></figure>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">Everything, calmly</p>
+  <h2>One screen for the whole day</h2>
+  <p>Not another stressful dashboard. A garden that grows when you do.</p></div>
+  <div class="features reveal">
+    <article class="card"><div class="ico i-rose">🌸</div><h3>Habits that bloom</h3><p>Every habit is a flower. Tick it and it opens with a petal burst — streaks, groups and a day score that tells the truth kindly.</p></article>
+    <article class="card"><div class="ico i-sky">🌲</div><h3>Focus forest</h3><p>A timer where the sun crosses the sky and every finished session plants a tree that never dies. Ambient rain, ocean and forest sounds built in.</p></article>
+    <article class="card"><div class="ico i-peach">🌕</div><h3>Poya calendar</h3><p>Sri Lanka public holidays and all 12 Poya days built in, a garden month view, your own events, and a calm card when today is special.</p></article>
+    <article class="card"><div class="ico i-mint">💰</div><h3>Money in rupees</h3><p>Income, spending, budgets and a six-month chart — in Rs by default, simple enough to actually keep up.</p></article>
+    <article class="card"><div class="ico i-gold">🎯</div><h3>2027 Goals</h3><p>Set them now, start 1 January. Milestones, progress and a countdown to your year — Day 1 of 365 is coming.</p></article>
+    <article class="card"><div class="ico i-lilac">🎨</div><h3>Theme worlds + Sprout</h3><p>Garden Cream, Kandyan, Vesak Night, Sakura and more. Your companion Sprout grows, dresses up and celebrates with you.</p></article>
+  </div>
+
+  <div class="show reveal">
+    <div><p class="eyebrow">Today, organised</p><h2>See your day score,<br>not your stress</h2>
+    <p>Habits, tasks, routine and goals as soft pastel cards with honest percentages. Everything for today, tucked away until you need it.</p>
+    <ul><li>Day score with a clear breakdown</li><li>Schedule strip with a live now-marker</li><li>Ctrl+K quick-add: “gym 6pm”, “buy eggs 12”</li></ul></div>
+    <div class="frame"><img src="assets/shot-habits.jpg" alt="Daybloom pastel category cards for habits, tasks, routine and goals"></div>
+  </div>
+  <div class="show rev reveal">
+    <div class="frame"><img src="assets/shot-focus.jpg" alt="Daybloom focus timer at dawn"></div>
+    <div><p class="eyebrow">Deep work, gently</p><h2>Focus that grows<br>a forest</h2>
+    <p>Pick a length, press start, watch dawn become golden hour. Finish, and a tree joins your permanent forest.</p>
+    <ul><li>Ambient sounds generated in-app, works offline</li><li>Breathing exercise for reset moments</li><li>Trees never die — no guilt mechanics</li></ul></div>
+  </div>
+  <div class="show reveal">
+    <div><p class="eyebrow">Money, clearly</p><h2>Rupees in,<br>rupees out</h2>
+    <p>A mini money tracker that answers the only questions that matter: where did it go, and am I okay this month?</p>
+    <ul><li>Category donut + six-month in/out chart</li><li>Monthly budgets with gentle warnings</li><li>Groceries and rules live here too</li></ul></div>
+    <div class="frame"><img src="assets/shot-money.jpg" alt="Daybloom money page with charts in rupees"></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">Start in 1 minute</p>
+  <h2>No install. No account. Just open it.</h2></div>
+  <div class="steps reveal">
+    <article class="step"><div class="num" style="background:#fde3ee">1</div><h3>Open the link</h3><p>Tap <strong>Open Daybloom free</strong> — it runs right in your browser on PC or phone. On phone, Add to Home Screen and it feels like an app.</p></article>
+    <article class="step"><div class="num" style="background:#dceffb">2</div><h3>Or download for PC</h3><p>Prefer a file? Download the zip, unzip anywhere, double-click <strong>Daybloom.html</strong> — works fully offline.</p></article>
+    <article class="step"><div class="num" style="background:#dcf3e2">3</div><h3>Make it yours</h3><p>Add your name, pick a few habits, choose a theme world and a scene. Your garden starts today.</p></article>
+  </div>
+</div></section>
+
+<section><div class="wrap"><div class="honest reveal">
+  <div><p class="eyebrow" style="color:#f6c453">Honest notes</p>
+  <h2>Built small,<br>on purpose</h2>
+  <p>Daybloom lives on your device — not a subscription, not a feed, not another account to manage.</p></div>
+  <ul>
+    <li>PC + mobile — open the link anywhere; the PC download works offline</li>
+    <li>No account, no cloud, no tracking</li>
+    <li>Your data auto-saves on your device; phone browsers can occasionally clear site data, so backup now and then from the ⋯ menu</li>
+    <li>Reminders ring while the tab is open</li>
+    <li>Free — if it helps you, share your garden with #daybloom</li>
+  </ul>
+</div></div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">Questions</p><h2>Before you start</h2></div>
+  <div class="faq reveal">
+    <details><summary>Is it really free?</summary><p>Yes — the full app, free. No trial, no locked features, no account. If it helps your 2027, sharing it is the best thank-you.</p></details>
+    <details><summary>Does it work on my phone?</summary><p>Yes! Open <strong>daybloom-seven.vercel.app/app</strong> on your phone, then tap Share → <strong>Add to Home Screen</strong> — Daybloom sits on your home screen like an app, with a bottom nav made for thumbs. Your data saves on your phone; backup now and then from the ⋯ menu, since phone browsers can occasionally clear site data.</p></details>
+    <details><summary>Is it safe? Where does my data go?</summary><p>Nowhere. The app is a single HTML file; your habits, notes and money are saved only in your own browser on your device. Use Backup in the ⋯ menu to keep a copy you control.</p></details>
+    <details><summary>How do I open it?</summary><p>Just tap <strong>Open Daybloom free</strong> above — no install. Or download the PC zip, unzip, and double-click <strong>Daybloom.html</strong>. The welcome PDF inside walks you through your first minute.</p></details>
+    <details><summary>What if I get a new version later?</summary><p>Backup from the ⋯ menu, open the new version, Restore. Your garden, streaks and forest come with you.</p></details>
+  </div>
+</div></section>
+
+<div class="batik" aria-hidden="true"></div>
+<section class="final"><div class="wrap reveal">
+  <p class="eyebrow">May your 2027 bloom</p>
+  <h2>One calm day,<br>one small habit,<br>one flower at a time.</h2>
+  <p>Open Daybloom free on PC or mobile, set your 2027 goals, and start Day 1 ready.</p>
+  <div class="cta-row" style="margin-top:0"><a class="btn" href="/app">🌿 Open Daybloom free</a>
+  <a class="btn ghost" href="Daybloom-free-PC-planner.zip" download>Download for PC</a></div>
+  <p class="cta-note">Free · PC + mobile · no account · or comment <strong>BLOOM</strong> on our posts</p>
+</div></section>
+
+<footer><div class="wrap">
+  <p class="serif">🌸 Daybloom — your life, one screen</p>
+  <p style="margin-top:8px">made by ravixvisuals · free for PC + mobile · your data stays on your device</p>
+</div></footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){
+    els.forEach(function(e){e.classList.add('in')});return;
+  }
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
